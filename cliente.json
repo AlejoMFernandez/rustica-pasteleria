@@ -1,0 +1,1777 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "rustica-pasteleria",
+ "nombre": "Rústica",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491121836526",
+ "instagram": "rustica.pasteleria",
+ "prefijoPedido": "RU",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "img/logo-tinta.svg",
+  "logoPanel": "img/logo.svg",
+  "logoClaro": "img/logo.svg",
+  "isotipo": "img/isotipo.png",
+  "favicon": "img/favicon.png",
+  "colores": {
+   "fondo": "#F4F2FC",
+   "superficie": "#FFFFFF",
+   "texto": "#241D4A",
+   "primario": "#A93A80",
+   "sobrePrimario": "#FFFFFF",
+   "acento": "#F1E444",
+   "sobreAcento": "#241D4A",
+   "borde": "#D5CFEE"
+  },
+  "fuentes": {
+   "titulos": "'Chonburi', serif",
+   "texto": "'Prompt', sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "redondeada",
+   "radio": "22px",
+   "sombra": "suave",
+   "borde": "2px",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "tienda": true,
+  "reservas": false,
+  "admin": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mar": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "jue": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "vie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "sab": [
+   [
+    "09:00",
+    "20:00"
+   ]
+  ],
+  "dom": [
+   [
+    "09:00",
+    "20:00"
+   ]
+  ]
+ },
+ "pedidos": {
+  "salidas": [
+   "whatsapp"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "sinPrecio": "a_confirmar",
+  "encargo": {
+   "anticipacionHoras": 24,
+   "diasAdelante": 21,
+   "franjas": [
+    {
+     "id": "manana",
+     "nombre": "Mañana",
+     "desde": "09:00",
+     "hasta": "13:00"
+    },
+    {
+     "id": "tarde",
+     "nombre": "Tarde",
+     "desde": "13:00",
+     "hasta": "17:00"
+    },
+    {
+     "id": "ultima",
+     "nombre": "Última hora",
+     "desde": "17:00",
+     "hasta": "20:00"
+    }
+   ]
+  }
+ },
+ "cartaQR": {
+  "pedir": false,
+  "estilo": "marca",
+  "textos": {
+   "titulo": "La carta",
+   "sub": "Escaneá y elegí qué merendar"
+  }
+ },
+ "textos": {
+  "tuPedido": "Tu caja",
+  "verPedido": "Tu caja",
+  "carritoVacio": "Tu caja está vacía.",
+  "carritoVacioSub": "Armá tu torta de tres pisos o encargá una entera y aparece acá.",
+  "enviarPedido": "Pedir por WhatsApp",
+  "porWhatsappSub": "Rústica te confirma el encargo y cómo pagarlo",
+  "pedidoListo": "¡Encargo enviado!",
+  "pedidoListoSub": "Tu código es {codigo}. Rústica lo ve en su panel y te escribe por WhatsApp.",
+  "notaItem": "Aclaración o mensaje para la torta",
+  "waPedido": "Hola {negocio}! Quiero hacer este encargo:",
+  "agregarPlato": "Agregar producto",
+  "plato": "Producto",
+  "buscarPlato": "Buscar un producto…"
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "desayunos",
+    "nombre": "Desayunos y meriendas",
+    "orden": 0
+   },
+   {
+    "id": "brunch",
+    "nombre": "Bruncheá con nosotros",
+    "orden": 1
+   },
+   {
+    "id": "todo-el-dia",
+    "nombre": "Todo el día",
+    "orden": 2
+   },
+   {
+    "id": "sandwiches",
+    "nombre": "Sándwiches",
+    "bajada": "Salen con papas rústicas o ensalada caesar sin pollo.",
+    "orden": 3
+   },
+   {
+    "id": "wraps",
+    "nombre": "Wraps",
+    "orden": 4
+   },
+   {
+    "id": "ensaladas",
+    "nombre": "Ensaladas",
+    "orden": 5
+   },
+   {
+    "id": "chicos",
+    "nombre": "Para chicos",
+    "orden": 6
+   },
+   {
+    "id": "porciones",
+    "nombre": "Porciones de torta",
+    "anticipacionHoras": 24,
+    "orden": 7
+   },
+   {
+    "id": "individuales",
+    "nombre": "Tortas individuales",
+    "orden": 8
+   },
+   {
+    "id": "pasteleria",
+    "nombre": "Pastelería",
+    "orden": 9
+   },
+   {
+    "id": "panaderia",
+    "nombre": "Panadería",
+    "orden": 10
+   },
+   {
+    "id": "cafeteria",
+    "nombre": "Cafetería",
+    "orden": 11
+   },
+   {
+    "id": "jugos",
+    "nombre": "Jugos y licuados",
+    "orden": 12
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Otras bebidas",
+    "orden": 13
+   },
+   {
+    "id": "tortas",
+    "nombre": "Tortas para encargar",
+    "tienda": true,
+    "anticipacionHoras": 48,
+    "orden": 14
+   }
+  ],
+  "productos": [
+   {
+    "id": "desayunos-argento",
+    "categoria": "desayunos",
+    "nombre": "Argento",
+    "descripcion": "Latte con dos medialunas.",
+    "precio": 10300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 0
+   },
+   {
+    "id": "desayunos-pamperito",
+    "categoria": "desayunos",
+    "nombre": "Pamperito",
+    "descripcion": "Latte con dos tostadas como hacían en casa: una con manteca y dulce de leche y otra con manteca y azúcar.",
+    "precio": 10500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 1
+   },
+   {
+    "id": "desayunos-power-r",
+    "categoria": "desayunos",
+    "nombre": "Power R",
+    "descripcion": "Bowl de frutas y granola, yogur casero, avo-toast y exprimido pequeño. Elegí latte, cappuccino, americano o flat white.",
+    "precio": 20500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 2
+   },
+   {
+    "id": "desayunos-buen-dia",
+    "categoria": "desayunos",
+    "nombre": "Buen día",
+    "descripcion": "Mix de tostadas con dulce casero de frutos rojos y queso o manteca, y exprimido pequeño. Podés pedirlo sin TACC.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "1",
+      "nombre": "Para 1",
+      "precio": 12200
+     },
+     {
+      "id": "2",
+      "nombre": "Para 2",
+      "precio": 24400
+     }
+    ],
+    "orden": 3
+   },
+   {
+    "id": "desayunos-nuevo-rustica",
+    "categoria": "desayunos",
+    "nombre": "Nuevo Rústica",
+    "descripcion": "Porción de torta o torta individual, cuadrado dulce, crumble cookie y exprimido pequeño. Con café a elección.",
+    "precio": 29400,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 4
+   },
+   {
+    "id": "desayunos-americano",
+    "categoria": "desayunos",
+    "nombre": "Americano",
+    "descripcion": "Panceta crocante, huevos revueltos y salchicha asada.",
+    "precio": 21600,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 5
+   },
+   {
+    "id": "brunch-brunch-rustica",
+    "categoria": "brunch",
+    "nombre": "Brunch Rústica",
+    "descripcion": "Para 2. Ciabatta italiana, danesa a elección, avocado con huevos revueltos, torta individual o porción, 2 exprimidos y 2 cafés o té.",
+    "precio": 65400,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 6
+   },
+   {
+    "id": "brunch-spring-brunch",
+    "categoria": "brunch",
+    "nombre": "Spring Brunch",
+    "descripcion": "Para 2. Tostadas francesas, croissant relleno, 2 palitos de queso o medialunas, bowl de frutas, alfajor, 2 limonadas con menta y jengibre y 2 cafés o té.",
+    "precio": 65400,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 7
+   },
+   {
+    "id": "brunch-full-color",
+    "categoria": "brunch",
+    "nombre": "Full Color",
+    "descripcion": "Para 2, viernes, sábados y domingos. Avocado toast con huevo, tostado en chipa de cabutia, croissant de pistacho, bowl de frutas, crumble cookie, 2 limonadas de frutos rojos y 2 cafés o té.",
+    "precio": 69800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 8
+   },
+   {
+    "id": "todo-el-dia-medialunas-con-jamon-y-queso",
+    "categoria": "todo-el-dia",
+    "nombre": "Medialunas con jamón y queso",
+    "descripcion": "2 unidades.",
+    "precio": 7700,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 9
+   },
+   {
+    "id": "todo-el-dia-croissant-con-jamon-y-queso",
+    "categoria": "todo-el-dia",
+    "nombre": "Croissant con jamón y queso",
+    "descripcion": "O con queso solo.",
+    "precio": 7700,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 10
+   },
+   {
+    "id": "todo-el-dia-tostado",
+    "categoria": "todo-el-dia",
+    "nombre": "Tostado",
+    "descripcion": "Jamón y queso en pan casero a elección.",
+    "precio": 9600,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 11
+   },
+   {
+    "id": "todo-el-dia-scon-de-queso",
+    "categoria": "todo-el-dia",
+    "nombre": "Scon de queso",
+    "descripcion": "Calentito, con lomito y queso o queso solo.",
+    "precio": 7200,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 12
+   },
+   {
+    "id": "todo-el-dia-focaccia-casera",
+    "categoria": "todo-el-dia",
+    "nombre": "Focaccia casera",
+    "descripcion": "Elegí tu preferida, rellena con jamón y queso.",
+    "precio": 10950,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 13
+   },
+   {
+    "id": "todo-el-dia-huevos-revueltos",
+    "categoria": "todo-el-dia",
+    "nombre": "Huevos revueltos",
+    "descripcion": "Con una tostada de pan semi integral con semillas o masa madre.",
+    "precio": 9850,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 14
+   },
+   {
+    "id": "todo-el-dia-avocado-toast-y-huevos-revueltos",
+    "categoria": "todo-el-dia",
+    "nombre": "Avocado toast y huevos revueltos",
+    "descripcion": "Tostada de masa madre con palta, cherrys, oliva y ciboulette.",
+    "precio": 12900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 15
+   },
+   {
+    "id": "todo-el-dia-croissant-brunchera",
+    "categoria": "todo-el-dia",
+    "nombre": "Croissant brunchera",
+    "descripcion": "Con huevos revueltos, lomito y cherrys.",
+    "precio": 11300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 16
+   },
+   {
+    "id": "todo-el-dia-flat-croissant",
+    "categoria": "todo-el-dia",
+    "nombre": "Flat croissant",
+    "descripcion": "Con crudo, guacamole, rúcula y huevo a la plancha.",
+    "precio": 12800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 17
+   },
+   {
+    "id": "todo-el-dia-chipalta",
+    "categoria": "todo-el-dia",
+    "nombre": "Chipalta",
+    "descripcion": "Base de chipa, palta, quinoa y brotes.",
+    "precio": 12800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 18
+   },
+   {
+    "id": "todo-el-dia-combo-scones",
+    "categoria": "todo-el-dia",
+    "nombre": "Combo scones",
+    "descripcion": "Con dulce casero de frutos rojos, queso o manteca. 3 unidades.",
+    "precio": 10400,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 19
+   },
+   {
+    "id": "todo-el-dia-chipa-de-cabutia",
+    "categoria": "todo-el-dia",
+    "nombre": "Chipa de cabutia",
+    "descripcion": "Tostado de chipa con lomito y queso.",
+    "precio": 12950,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 20
+   },
+   {
+    "id": "todo-el-dia-triffle",
+    "categoria": "todo-el-dia",
+    "nombre": "Triffle",
+    "descripcion": "Frutos rojos, banana, yogur casero y granola.",
+    "precio": 9950,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 21
+   },
+   {
+    "id": "todo-el-dia-tostadas-francesas",
+    "categoria": "todo-el-dia",
+    "nombre": "Tostadas francesas",
+    "descripcion": "Rebanadas húmedas de pan de molde, con miel y canela.",
+    "precio": 13300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 22
+   },
+   {
+    "id": "todo-el-dia-tostadas-francesas-con-frutas",
+    "categoria": "todo-el-dia",
+    "nombre": "Tostadas francesas con frutas",
+    "descripcion": "Rebanadas tiernas y húmedas de pan de molde con frutas.",
+    "precio": 15500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 23
+   },
+   {
+    "id": "sandwiches-ciabatta-caesar",
+    "categoria": "sandwiches",
+    "nombre": "Ciabatta caesar",
+    "descripcion": "Pollo a la plancha, queso fundido, lechuga y aderezo caesar.",
+    "precio": 19900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 24
+   },
+   {
+    "id": "sandwiches-ciabatta-criolla",
+    "categoria": "sandwiches",
+    "nombre": "Ciabatta criolla",
+    "descripcion": "Ternera desmechada, jamón, muzzarella y salsa criolla.",
+    "precio": 21000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 25
+   },
+   {
+    "id": "sandwiches-ciabatta-italiana",
+    "categoria": "sandwiches",
+    "nombre": "Ciabatta italiana",
+    "descripcion": "Jamón crudo, rúcula, burrata y pesto.",
+    "precio": 19900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 26
+   },
+   {
+    "id": "sandwiches-pulled-pork",
+    "categoria": "sandwiches",
+    "nombre": "Pulled pork",
+    "descripcion": "Bondiola braseada con bbq, pepinillos, sardo y cebolla caramelizada en panini.",
+    "precio": 21000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 27
+   },
+   {
+    "id": "sandwiches-big-moz",
+    "categoria": "sandwiches",
+    "nombre": "Big Moz",
+    "descripcion": "Focaccia XL de cheddar y panceta rellena de ternera desmenuzada en fondue de quesos y cebolla caramelizada.",
+    "precio": 23300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 28
+   },
+   {
+    "id": "wraps-wrap-de-ternera",
+    "categoria": "wraps",
+    "nombre": "Wrap de ternera",
+    "descripcion": "Ternera, morrón asado, cebolla y queso fundido.",
+    "precio": 17800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 29
+   },
+   {
+    "id": "wraps-wrap-de-pollo-y-vegetales",
+    "categoria": "wraps",
+    "nombre": "Wrap de pollo y vegetales",
+    "descripcion": "Vegetales asados, pollo y queso fundido. Podés pedirlo sin pollo.",
+    "precio": 16700,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 30
+   },
+   {
+    "id": "wraps-wrap-tuna",
+    "categoria": "wraps",
+    "nombre": "Wrap tuna",
+    "descripcion": "Mayo de atún, lechuga, tomate, queso y aceitunas.",
+    "precio": 16700,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 31
+   },
+   {
+    "id": "wraps-guarnicion-de-papas-o-ensalada",
+    "categoria": "wraps",
+    "nombre": "Guarnición de papas o ensalada",
+    "descripcion": "",
+    "precio": 3200,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 32
+   },
+   {
+    "id": "ensaladas-cesar",
+    "categoria": "ensaladas",
+    "nombre": "César",
+    "descripcion": "Mix de verdes, crutones, pollo, hebras de queso, panceta y aderezo.",
+    "precio": 19400,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 33
+   },
+   {
+    "id": "ensaladas-mia-p",
+    "categoria": "ensaladas",
+    "nombre": "Mia P",
+    "descripcion": "Mix de verdes, garbanzos, quinoa, cherrys asados, choclo, cebolla morada encurtida y palta.",
+    "precio": 17800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 34
+   },
+   {
+    "id": "ensaladas-coti-s-choice",
+    "categoria": "ensaladas",
+    "nombre": "Coti's Choice",
+    "descripcion": "Lechuga, tomate confitado, cebolla caramelizada, crema de palta, pollo crispy y polvo de almendras. Opcional nuggets veganos.",
+    "precio": 17800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 35
+   },
+   {
+    "id": "chicos-milanesa-de-peceto-napolitana",
+    "categoria": "chicos",
+    "nombre": "Milanesa de peceto napolitana",
+    "descripcion": "Con papas y gaseosa, Cepita o agua.",
+    "precio": 17200,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 36
+   },
+   {
+    "id": "chicos-pollo-grillado",
+    "categoria": "chicos",
+    "nombre": "Pollo grillado",
+    "descripcion": "Con choclo, tomate y quinoa o papas, y gaseosa, Cepita o agua.",
+    "precio": 17200,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 37
+   },
+   {
+    "id": "porcion-carrot",
+    "categoria": "porciones",
+    "nombre": "Porción Carrot cake",
+    "descripcion": "",
+    "precio": 11900,
+    "foto": "img/mini-carrot.webp",
+    "etiquetas": [],
+    "orden": 38
+   },
+   {
+    "id": "porcion-redvelvet",
+    "categoria": "porciones",
+    "nombre": "Porción Red velvet",
+    "descripcion": "",
+    "precio": 12500,
+    "foto": "img/mini-redvelvet.webp",
+    "etiquetas": [],
+    "orden": 39
+   },
+   {
+    "id": "porcion-matilda",
+    "categoria": "porciones",
+    "nombre": "Porción Matilda",
+    "descripcion": "",
+    "precio": 12500,
+    "foto": "img/mini-matilda.webp",
+    "etiquetas": [],
+    "orden": 40
+   },
+   {
+    "id": "porcion-cheesecake",
+    "categoria": "porciones",
+    "nombre": "Porción Cheesecake",
+    "descripcion": "De chocolate blanco y frutos rojos.",
+    "precio": 11900,
+    "foto": "img/mini-cheesecake.webp",
+    "etiquetas": [],
+    "orden": 41
+   },
+   {
+    "id": "porciones-porcion-marquise-sin-harina",
+    "categoria": "porciones",
+    "nombre": "Porción Marquise sin harina",
+    "descripcion": "",
+    "precio": 11900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 42
+   },
+   {
+    "id": "porciones-porcion-torta-alfajor",
+    "categoria": "porciones",
+    "nombre": "Porción Torta alfajor",
+    "descripcion": "",
+    "precio": 11900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 43
+   },
+   {
+    "id": "porciones-porcion-nube-de-nuez",
+    "categoria": "porciones",
+    "nombre": "Porción Nube de nuez",
+    "descripcion": "",
+    "precio": 11900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 44
+   },
+   {
+    "id": "porcion-rogel",
+    "categoria": "porciones",
+    "nombre": "Porción Rogel",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/mini-rogel.webp",
+    "etiquetas": [],
+    "orden": 45
+   },
+   {
+    "id": "porcion-balcarce",
+    "categoria": "porciones",
+    "nombre": "Porción Balcarce",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 46
+   },
+   {
+    "id": "porcion-milka",
+    "categoria": "porciones",
+    "nombre": "Porción Milka",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/mini-milka.webp",
+    "etiquetas": [],
+    "orden": 47
+   },
+   {
+    "id": "individuales-lemon-pie-individual",
+    "categoria": "individuales",
+    "nombre": "Lemon pie individual",
+    "descripcion": "",
+    "precio": 10600,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 48
+   },
+   {
+    "id": "individuales-apple-crumble-individual",
+    "categoria": "individuales",
+    "nombre": "Apple crumble individual",
+    "descripcion": "",
+    "precio": 10400,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 49
+   },
+   {
+    "id": "individuales-chocotorta-individual",
+    "categoria": "individuales",
+    "nombre": "Chocotorta individual",
+    "descripcion": "",
+    "precio": 11500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 50
+   },
+   {
+    "id": "individuales-cheesecake-de-frutos-rojos-individual",
+    "categoria": "individuales",
+    "nombre": "Cheesecake de frutos rojos individual",
+    "descripcion": "",
+    "precio": 11500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 51
+   },
+   {
+    "id": "individuales-cheesecake-de-maracuya-individual",
+    "categoria": "individuales",
+    "nombre": "Cheesecake de maracuyá individual",
+    "descripcion": "",
+    "precio": 11500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 52
+   },
+   {
+    "id": "individuales-cheesecake-de-oreo-individual",
+    "categoria": "individuales",
+    "nombre": "Cheesecake de Oreo individual",
+    "descripcion": "",
+    "precio": 11500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 53
+   },
+   {
+    "id": "pasteleria-cookie-pistacho-o-avellanas",
+    "categoria": "pasteleria",
+    "nombre": "Cookie pistacho o avellanas",
+    "descripcion": "",
+    "precio": 6400,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 54
+   },
+   {
+    "id": "pasteleria-cookie",
+    "categoria": "pasteleria",
+    "nombre": "Cookie",
+    "descripcion": "Red velvet, Oreo, salted caramel o key lime.",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 55
+   },
+   {
+    "id": "pasteleria-cookie-chips",
+    "categoria": "pasteleria",
+    "nombre": "Cookie chips",
+    "descripcion": "",
+    "precio": 5500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 56
+   },
+   {
+    "id": "pasteleria-cuadrados-dulces",
+    "categoria": "pasteleria",
+    "nombre": "Cuadrados dulces",
+    "descripcion": "Limón o brownie.",
+    "precio": 5500,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 57
+   },
+   {
+    "id": "pasteleria-brownie-cheesecake",
+    "categoria": "pasteleria",
+    "nombre": "Brownie cheesecake",
+    "descripcion": "",
+    "precio": 5900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 58
+   },
+   {
+    "id": "pasteleria-cuadrado-de-coco-y-dulce-de-leche",
+    "categoria": "pasteleria",
+    "nombre": "Cuadrado de coco y dulce de leche",
+    "descripcion": "",
+    "precio": 5900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 59
+   },
+   {
+    "id": "pasteleria-alfajores",
+    "categoria": "pasteleria",
+    "nombre": "Alfajores",
+    "descripcion": "Maicena, o dulce de leche y chocolate.",
+    "precio": 5300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 60
+   },
+   {
+    "id": "pasteleria-alfajor-de-almendras-y-dulce-de-leche",
+    "categoria": "pasteleria",
+    "nombre": "Alfajor de almendras y dulce de leche",
+    "descripcion": "",
+    "precio": 5700,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 61
+   },
+   {
+    "id": "panaderia-medialuna-de-manteca",
+    "categoria": "panaderia",
+    "nombre": "Medialuna de manteca",
+    "descripcion": "",
+    "precio": 2100,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 62
+   },
+   {
+    "id": "panaderia-croissant",
+    "categoria": "panaderia",
+    "nombre": "Croissant",
+    "descripcion": "",
+    "precio": 4000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 63
+   },
+   {
+    "id": "panaderia-pain-au-chocolat",
+    "categoria": "panaderia",
+    "nombre": "Pain au chocolat",
+    "descripcion": "",
+    "precio": 4300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 64
+   },
+   {
+    "id": "panaderia-palitos-de-queso",
+    "categoria": "panaderia",
+    "nombre": "Palitos de queso",
+    "descripcion": "",
+    "precio": 2000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 65
+   },
+   {
+    "id": "panaderia-scon-de-parmesano",
+    "categoria": "panaderia",
+    "nombre": "Scon de parmesano",
+    "descripcion": "",
+    "precio": 5200,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 66
+   },
+   {
+    "id": "panaderia-cinnamon-roll",
+    "categoria": "panaderia",
+    "nombre": "Cinnamon roll",
+    "descripcion": "",
+    "precio": 5200,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 67
+   },
+   {
+    "id": "cafeteria-espresso",
+    "categoria": "cafeteria",
+    "nombre": "Espresso",
+    "descripcion": "",
+    "precio": 5300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 68
+   },
+   {
+    "id": "cafeteria-doppio",
+    "categoria": "cafeteria",
+    "nombre": "Doppio",
+    "descripcion": "",
+    "precio": 6100,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 69
+   },
+   {
+    "id": "cafeteria-lungo",
+    "categoria": "cafeteria",
+    "nombre": "Lungo",
+    "descripcion": "",
+    "precio": 5300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 70
+   },
+   {
+    "id": "cafeteria-americano",
+    "categoria": "cafeteria",
+    "nombre": "Americano",
+    "descripcion": "",
+    "precio": 7000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 71
+   },
+   {
+    "id": "cafeteria-cortadito",
+    "categoria": "cafeteria",
+    "nombre": "Cortadito",
+    "descripcion": "",
+    "precio": 6650,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 72
+   },
+   {
+    "id": "cafeteria-macchiato",
+    "categoria": "cafeteria",
+    "nombre": "Macchiato",
+    "descripcion": "",
+    "precio": 6650,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 73
+   },
+   {
+    "id": "cafeteria-cappuccino",
+    "categoria": "cafeteria",
+    "nombre": "Cappuccino",
+    "descripcion": "Con chocolate y canela.",
+    "precio": 7750,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 74
+   },
+   {
+    "id": "cafeteria-flat-white",
+    "categoria": "cafeteria",
+    "nombre": "Flat white",
+    "descripcion": "",
+    "precio": 7650,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 75
+   },
+   {
+    "id": "cafeteria-latte",
+    "categoria": "cafeteria",
+    "nombre": "Latte",
+    "descripcion": "",
+    "precio": 7600,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 76
+   },
+   {
+    "id": "cafeteria-vainilla-latte",
+    "categoria": "cafeteria",
+    "nombre": "Vainilla latte",
+    "descripcion": "",
+    "precio": 8800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 77
+   },
+   {
+    "id": "cafeteria-caramel-latte",
+    "categoria": "cafeteria",
+    "nombre": "Caramel latte",
+    "descripcion": "",
+    "precio": 8800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 78
+   },
+   {
+    "id": "cafeteria-cinnamon-latte",
+    "categoria": "cafeteria",
+    "nombre": "Cinnamon latte",
+    "descripcion": "",
+    "precio": 8800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 79
+   },
+   {
+    "id": "cafeteria-mocca",
+    "categoria": "cafeteria",
+    "nombre": "Mocca",
+    "descripcion": "",
+    "precio": 8700,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 80
+   },
+   {
+    "id": "cafeteria-tazones",
+    "categoria": "cafeteria",
+    "nombre": "Tazones",
+    "descripcion": "Latte, café con leche o cappuccino.",
+    "precio": 10100,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 81
+   },
+   {
+    "id": "cafeteria-latte-de-choco-avellanas",
+    "categoria": "cafeteria",
+    "nombre": "Latte de choco-avellanas",
+    "descripcion": "Saborizado, en tazón, receta de los baristas.",
+    "precio": 10300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 82
+   },
+   {
+    "id": "cafeteria-kinder-latte",
+    "categoria": "cafeteria",
+    "nombre": "Kinder latte",
+    "descripcion": "Con saborcito a Kinder.",
+    "precio": 11300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 83
+   },
+   {
+    "id": "cafeteria-latte-de-pistacho",
+    "categoria": "cafeteria",
+    "nombre": "Latte de pistacho",
+    "descripcion": "",
+    "precio": 11300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 84
+   },
+   {
+    "id": "cafeteria-latte-frio",
+    "categoria": "cafeteria",
+    "nombre": "Latte frío",
+    "descripcion": "",
+    "precio": 7600,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 85
+   },
+   {
+    "id": "cafeteria-flat-frio",
+    "categoria": "cafeteria",
+    "nombre": "Flat frío",
+    "descripcion": "",
+    "precio": 7650,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 86
+   },
+   {
+    "id": "cafeteria-submarino",
+    "categoria": "cafeteria",
+    "nombre": "Submarino",
+    "descripcion": "",
+    "precio": 9900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 87
+   },
+   {
+    "id": "cafeteria-te",
+    "categoria": "cafeteria",
+    "nombre": "Té",
+    "descripcion": "",
+    "precio": 5800,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 88
+   },
+   {
+    "id": "cafeteria-te-en-hebras",
+    "categoria": "cafeteria",
+    "nombre": "Té en hebras",
+    "descripcion": "Consultá por la opción disponible.",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "i",
+      "nombre": "Tetera individual",
+      "precio": 7900
+     },
+     {
+      "id": "c",
+      "nombre": "Tetera para compartir",
+      "precio": 11000
+     }
+    ],
+    "orden": 89
+   },
+   {
+    "id": "jugos-exprimido-de-naranja",
+    "categoria": "jugos",
+    "nombre": "Exprimido de naranja",
+    "descripcion": "100% natural.",
+    "precio": 9100,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 90
+   },
+   {
+    "id": "jugos-licuado-de-banana-con-leche",
+    "categoria": "jugos",
+    "nombre": "Licuado de banana con leche",
+    "descripcion": "",
+    "precio": 8600,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 91
+   },
+   {
+    "id": "jugos-limonada-clasica",
+    "categoria": "jugos",
+    "nombre": "Limonada clásica",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "v",
+      "nombre": "Vaso",
+      "precio": 7600
+     },
+     {
+      "id": "j",
+      "nombre": "Jarra",
+      "precio": 14000
+     }
+    ],
+    "orden": 92
+   },
+   {
+    "id": "jugos-limonada-con-menta-y-jengibre",
+    "categoria": "jugos",
+    "nombre": "Limonada con menta y jengibre",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "v",
+      "nombre": "Vaso",
+      "precio": 7900
+     },
+     {
+      "id": "j",
+      "nombre": "Jarra",
+      "precio": 14500
+     }
+    ],
+    "orden": 93
+   },
+   {
+    "id": "jugos-pomelada-con-menta-y-jengibre",
+    "categoria": "jugos",
+    "nombre": "Pomelada con menta y jengibre",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "v",
+      "nombre": "Vaso",
+      "precio": 7900
+     },
+     {
+      "id": "j",
+      "nombre": "Jarra",
+      "precio": 14500
+     }
+    ],
+    "orden": 94
+   },
+   {
+    "id": "jugos-frutilla-y-cardamomo",
+    "categoria": "jugos",
+    "nombre": "Frutilla y cardamomo",
+    "descripcion": "",
+    "precio": 10300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 95
+   },
+   {
+    "id": "jugos-smoothie-de-frutos-rojos",
+    "categoria": "jugos",
+    "nombre": "Smoothie de frutos rojos",
+    "descripcion": "",
+    "precio": 10400,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 96
+   },
+   {
+    "id": "jugos-mango-anana-y-naranja",
+    "categoria": "jugos",
+    "nombre": "Mango, ananá y naranja",
+    "descripcion": "",
+    "precio": 10300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 97
+   },
+   {
+    "id": "bebidas-agua-con-o-sin-gas",
+    "categoria": "bebidas",
+    "nombre": "Agua con o sin gas",
+    "descripcion": "",
+    "precio": 4650,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 98
+   },
+   {
+    "id": "bebidas-aguas-saborizadas",
+    "categoria": "bebidas",
+    "nombre": "Aguas saborizadas",
+    "descripcion": "",
+    "precio": 4900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 99
+   },
+   {
+    "id": "bebidas-gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa",
+    "descripcion": "",
+    "precio": 4900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 100
+   },
+   {
+    "id": "bebidas-corona-porron",
+    "categoria": "bebidas",
+    "nombre": "Corona porrón",
+    "descripcion": "",
+    "precio": 8900,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 101
+   },
+   {
+    "id": "bebidas-copa-de-vino",
+    "categoria": "bebidas",
+    "nombre": "Copa de vino",
+    "descripcion": "",
+    "precio": 11300,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 102
+   },
+   {
+    "id": "torta-milka",
+    "categoria": "tortas",
+    "nombre": "Milka",
+    "descripcion": "4 pisos, relleno de dulce de leche y ganache de chocolate, con alfajores Milka.",
+    "precio": null,
+    "foto": "img/mini-milka.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 88000
+     }
+    ],
+    "orden": 103
+   },
+   {
+    "id": "torta-redvelvet",
+    "categoria": "tortas",
+    "nombre": "Red velvet",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/mini-redvelvet.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 43000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 67000
+     }
+    ],
+    "orden": 104
+   },
+   {
+    "id": "torta-rogel",
+    "categoria": "tortas",
+    "nombre": "Rogel",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/mini-rogel.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 47000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 72000
+     }
+    ],
+    "orden": 105
+   },
+   {
+    "id": "torta-cheesecake-fr",
+    "categoria": "tortas",
+    "nombre": "Cheesecake de frutos rojos",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/mini-cheesecake.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 31000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 53000
+     }
+    ],
+    "orden": 106
+   },
+   {
+    "id": "torta-carrot",
+    "categoria": "tortas",
+    "nombre": "Carrot cake",
+    "descripcion": "Húmeda, fresca y bien cargadita.",
+    "precio": null,
+    "foto": "img/mini-carrot.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 39000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 67000
+     }
+    ],
+    "orden": 107
+   },
+   {
+    "id": "torta-matilda",
+    "categoria": "tortas",
+    "nombre": "Matilda",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/mini-matilda.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 43000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 67000
+     }
+    ],
+    "orden": 108
+   },
+   {
+    "id": "torta-cadbury",
+    "categoria": "tortas",
+    "nombre": "Cadbury",
+    "descripcion": "Base de marquise, mousse de frutilla, ganache y rosetas, con Cadbury Yoghurt Frutilla.",
+    "precio": null,
+    "foto": "img/mini-cadbury.webp",
+    "etiquetas": [],
+    "orden": 109
+   },
+   {
+    "id": "torta-cheesecake-cb",
+    "categoria": "tortas",
+    "nombre": "Cheesecake de chocolate blanco y frutos rojos",
+    "descripcion": "",
+    "precio": null,
+    "foto": "img/mini-cheesecake.webp",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 55000
+     }
+    ],
+    "orden": 110
+   },
+   {
+    "id": "torta-cheesecake-de-oreo",
+    "categoria": "tortas",
+    "nombre": "Cheesecake de Oreo",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 31000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 53000
+     }
+    ],
+    "orden": 111
+   },
+   {
+    "id": "torta-cheesecake-de-maracuya",
+    "categoria": "tortas",
+    "nombre": "Cheesecake de maracuyá",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 31000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 53000
+     }
+    ],
+    "orden": 112
+   },
+   {
+    "id": "torta-super-brownie",
+    "categoria": "tortas",
+    "nombre": "Súper brownie",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 32000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 53000
+     }
+    ],
+    "orden": 113
+   },
+   {
+    "id": "torta-brownie-con-frutos-rojos",
+    "categoria": "tortas",
+    "nombre": "Brownie con frutos rojos",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 55000
+     }
+    ],
+    "orden": 114
+   },
+   {
+    "id": "torta-patagonica",
+    "categoria": "tortas",
+    "nombre": "Patagónica",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 55000
+     }
+    ],
+    "orden": 115
+   },
+   {
+    "id": "torta-oreotorta",
+    "categoria": "tortas",
+    "nombre": "Oreotorta",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 34000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 55000
+     }
+    ],
+    "orden": 116
+   },
+   {
+    "id": "torta-chocotorta",
+    "categoria": "tortas",
+    "nombre": "Chocotorta",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 34000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 55000
+     }
+    ],
+    "orden": 117
+   },
+   {
+    "id": "torta-marquise-sin-harina-con-frutillas-y-crema",
+    "categoria": "tortas",
+    "nombre": "Marquise sin harina con frutillas y crema",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 38000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 59000
+     }
+    ],
+    "orden": 118
+   },
+   {
+    "id": "torta-balcarce",
+    "categoria": "tortas",
+    "nombre": "Balcarce",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 40000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 67000
+     }
+    ],
+    "orden": 119
+   },
+   {
+    "id": "torta-nube-de-nuez",
+    "categoria": "tortas",
+    "nombre": "Nube de nuez",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 35000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 58000
+     }
+    ],
+    "orden": 120
+   },
+   {
+    "id": "torta-vasca",
+    "categoria": "tortas",
+    "nombre": "Vasca",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 36000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 12 a 15",
+      "precio": 63000
+     }
+    ],
+    "orden": 121
+   },
+   {
+    "id": "torta-lemon-pie",
+    "categoria": "tortas",
+    "nombre": "Lemon pie",
+    "descripcion": "Tarta grande, 8 a 10 porciones.",
+    "precio": 45000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 122
+   },
+   {
+    "id": "torta-apple-crumble",
+    "categoria": "tortas",
+    "nombre": "Apple crumble",
+    "descripcion": "Tarta grande, 8 a 10 porciones.",
+    "precio": 42000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 123
+   },
+   {
+    "id": "torta-key-lime",
+    "categoria": "tortas",
+    "nombre": "Key lime pie",
+    "descripcion": "",
+    "precio": null,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "med",
+      "nombre": "Mediana, 6 a 8",
+      "precio": 35000
+     },
+     {
+      "id": "gra",
+      "nombre": "Grande, 8 a 10",
+      "precio": 48000
+     }
+    ],
+    "orden": 124
+   },
+   {
+    "id": "torta-buttercream",
+    "categoria": "tortas",
+    "nombre": "Buttercream cake",
+    "descripcion": "Decorada, con el mensaje que quieras.",
+    "precio": 90000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 125
+   },
+   {
+    "id": "torta-choco-personalizada",
+    "categoria": "tortas",
+    "nombre": "Chocotorta personalizada",
+    "descripcion": "Con el mensaje que quieras.",
+    "precio": 65000,
+    "foto": "",
+    "etiquetas": [],
+    "orden": 126
+   }
+  ]
+ }
+}
